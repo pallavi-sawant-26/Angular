@@ -1,0 +1,62 @@
+<div  class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+      <h2 class="fw-bold text-primary">Dashboard</h2>
+      <p class="text-muted mb-0">Welcome to your dashboard!</p>
+    </div>
+    <span class="badge bg-success fs-6">Active</span>
+    </div>
+    <!-- Welcome card -->
+    <div class="card border-0 shadow-sm text-white bg-primary mb-4">
+        <div class="card-body p-4">
+            <h3 class="fw-bold">
+                Welcome, {{user?.userName}}
+            </h3>
+             <p class="mb-0">You have successfully logged in.</p>
+        </div>
+
+    </div>
+    <!--User information-->
+    <div class="card shadow-sm border-0 mb-4">
+        <div class="card-header bg-white py-3">
+            <h5 class="mb-0 fw-bold">User Information</h5>
+        </div>
+        <div class="card-body">
+            <div class="row py-3 border-bottom">
+                <div class="col-5 text-muted">
+                    Username
+                </div>
+                <div class="col-7 fw-semibold">
+                {{ user?.userName }}
+                </div>
+            </div>
+             <div class="row py-3">
+                <div class="col-5 text-muted">Role</div>
+                <div class="col-7">
+                <span class="badge bg-info text-dark">
+                    {{ user?.role }}
+                </span>
+                </div>
+             </div>
+
+        </div>
+
+    </div>
+    <p>
+      Role:
+      {{user?.role}}
+    </p>
+
+    <!--Action buttons-->
+    <div class="d-flex flex-wrap gap-3">
+
+    </div>
+
+    <button class="btn btn-primary px-4" (click)="goAdmin()">
+      Admin Page
+    </button>
+
+    <button class="btn btn-danger px-4 mx-2" (click)="logout()">
+      Logout
+    </button>
+</div>
